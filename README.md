@@ -1,6 +1,6 @@
 # Mastering React Hooks: useEffect, useReducer, and Custom Hooks
 
-Read the full tutorial [here]().
+Read the full tutorial [here](https://www.djamware.com/post/68d0b91859beca539d3516b8/mastering-react-hooks-useeffect-usereducer-and-custom-hooks).
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
